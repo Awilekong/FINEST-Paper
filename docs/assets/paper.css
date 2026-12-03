@@ -82,16 +82,18 @@ h1, h2, h3, h4 { color: var(--ink); }
 .authors sup { font-size: 16px; line-height: 0; margin-left: 2px; color: var(--accent); }
 .corresponding { font-size: 16px; font-style: italic; color: var(--text-secondary); margin: 14px 0 24px; }
 .hero .button-row { justify-content: center; gap: 12px; }
-.hero .btn { min-width: 166px; min-height: 76px; border-radius: 9px; padding: 12px 22px; font-size: 18px; font-weight: 600; box-shadow: none; }
-.hero .btn.soon { border: 1px solid var(--border-strong); background-color: var(--tint); background-image: linear-gradient(var(--tint),var(--tint)); color: var(--accent-ink); }
-.hero .btn.soon:hover { background-color: var(--tint-hover); background-image: linear-gradient(var(--tint-hover),var(--tint-hover)); border-color: var(--accent); }
+.hero .btn { min-width: 166px; min-height: 76px; border-radius: 9px; padding: 12px 22px; font-size: 18px; font-weight: 600; background: #f2f6fa; border-color: #d7e1eb; color: #294965; box-shadow: none; transition: background .18s, border-color .18s, color .18s; }
+.hero .btn:hover { background: #e6eef6; border-color: #a6bbce; color: #203e59; box-shadow: none; }
+.hero .btn.soon { background: #fafbfc; border-color: #e5e9ee; color: #667584; }
+.hero .btn.soon:hover { background: #f4f6f8; border-color: #d2dae3; color: #566676; }
 .hero .btn .icon { display: none; }
 .hero .btn .button-text { gap: 3px; }
 .hero .btn small { font-size: 16px; color: var(--text-secondary); font-weight: 400; }
-.hero .challenge-entry { gap: 14px; background: var(--accent); background-image: linear-gradient(var(--accent),var(--accent)); color: white; }
-.hero .challenge-entry:hover { background-image: linear-gradient(var(--accent-hover),var(--accent-hover)); }
+.hero .btn.soon small { color: #607080; }
+.hero .challenge-entry { gap: 14px; background: #f7f1e9; border-color: #e5d8c8; color: #765338; }
+.hero .challenge-entry:hover { background: #efe3d4; border-color: #c8aa8c; color: #65442c; }
 .hero .challenge-entry .icon { display: block; width: 21px; height: 21px; }
-.hero .challenge-entry span { color: white; }
+.hero .challenge-entry span { color: inherit; }
 .hero-media { width: min(1320px, calc(100vw - 80px)); margin-top: 0; margin-bottom: 0; }
 .hero-video-meta { display: flex; justify-content: space-between; gap: 18px; margin: 0 0 10px; font-size: 16px; font-weight: 450; line-height: 1.5; color: var(--text-secondary); }
 .hero-media .media-frame { border: 1px solid var(--rule); border-radius: 10px; background: var(--surface); box-shadow: 0 5px 22px #172c4209; }
