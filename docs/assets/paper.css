@@ -84,10 +84,12 @@ h1, h2, h3, h4 { color: var(--ink); }
 .affiliations li { margin: 0; padding: 0; }
 .affiliations sup { margin-right: 4px; color: var(--accent); font-size: 11px; }
 .corresponding { font-size: 14px; font-style: italic; color: var(--text-secondary); margin: 12px 0 0; }
-.institution-logos { display: flex; align-items: center; justify-content: center; gap: 38px; margin: 24px auto 30px; padding: 0; list-style: none; }
+.institution-logos { display: flex; flex-wrap: wrap; row-gap: 18px; align-items: center; justify-content: center; gap: 38px; margin: 24px auto 30px; padding: 0; list-style: none; }
 .institution-logos li { margin: 0; padding: 0; }
 .institution-mark { position: relative; display: block; width: 58px; height: 58px; overflow: hidden; }
 .institution-mark img { width: 100%; height: 100%; object-fit: contain; display: block; }
+/* Preserve the full official GAC Group wordmark and its aspect ratio. */
+.institution-mark-gac { width: 220px; }
 /* Show the official ZJU emblem without the PNG's surrounding whitespace. */
 .institution-mark-zju img { position: absolute; width: 177.653631%; height: 141.340782%; max-width: none; left: -36.312849%; top: -23.463687%; }
 .hero .button-row { justify-content: center; gap: 12px; }
@@ -234,6 +236,7 @@ h1, h2, h3, h4 { color: var(--ink); }
   .corresponding { margin: 12px 0 0; }
   .institution-logos { gap: clamp(15px, 5vw, 26px); margin: 22px auto 26px; }
   .institution-mark { width: 44px; height: 44px; }
+  .institution-mark-gac { width: 200px; }
   .hero .button-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; max-width: 440px; margin: auto; }
   .hero .btn { min-width: 0; min-height: 76px; padding: 12px 10px; font-size: 18px; }
   .hero .btn small { font-size: 16px; }
