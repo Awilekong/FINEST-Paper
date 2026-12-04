@@ -10,6 +10,8 @@ This repository contains the static paper website and its media. GitHub Pages se
 
 Documentation: https://awilekong.github.io/FINEST/
 
-Paper and dataset resources will be linked when released.
+Paper: https://arxiv.org/pdf/2612.04960
+
+The dataset will be linked when released.
 
 The website does not assign a new license to research figures, videos or third-party material. The bundled Geist font license is included under `docs/assets/fonts/OFL.txt`.
